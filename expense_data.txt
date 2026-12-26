@@ -1,0 +1,20 @@
+1
+1
+Weekends Bills
+800.43
+2
+2
+Pizza Hut
+24
+3
+7
+Air Jordans
+40
+4
+6
+Comedy Show
+25.99
+5
+9
+Co-Pay
+30.99

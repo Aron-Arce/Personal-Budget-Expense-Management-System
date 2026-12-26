@@ -1,0 +1,33 @@
+1
+Rent / Housing
+13000
+2
+Groceries
+400
+3
+Dining Out
+150
+4
+Transportation
+120
+5
+Subscriptions
+60
+6
+Entertainment
+80
+7
+School
+200
+8
+Shopping
+160
+9
+Health
+50
+10
+Other
+100
+11
+Turkey
+67.79
